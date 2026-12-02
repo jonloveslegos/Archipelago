@@ -356,14 +356,67 @@ class AddDoorLocks(NamedRange):
     The doors at the hub will never be locked
     Adds one location at each locked transition as well, approach the transition to obtain the location, can still be obtained even after unlocking it.
     If the current room has a locked transition, you can press W to warp to the hub, to prevent you from being softlocked inside a one-way room.
-    Genocide route goal lowers the possible maximum to 190."""
+    Neutral route goal lowers the possible maximum to 213.
+    Genocide route goal lowers the possible maximum to 201."""
     
     display_name = "Door Locks Added"
     default = 0
     range_start = 0
-    range_end = 206
+    range_end = 217
     special_range_names = {
         "maximum": range_end,
+    }
+
+
+class RuinsKillCount(NamedRange):
+    """Amount of kills needed to clear Ruins.
+    Only matters if goal includes Genocide."""
+    
+    display_name = "Ruins Kill Count"
+    default = "vanilla"
+    range_start = 1
+    range_end = 100
+    special_range_names = {
+        "vanilla": 20,
+    }
+
+
+class SnowdinKillCount(NamedRange):
+    """Amount of kills needed to clear Snowdin.
+    Only matters if goal includes Genocide."""
+    
+    display_name = "Snowdin Kill Count"
+    default = "vanilla"
+    range_start = 1
+    range_end = 100
+    special_range_names = {
+        "vanilla": 16,
+    }
+
+
+class WaterfallKillCount(NamedRange):
+    """Amount of kills needed to clear Waterfall.
+    Only matters if goal includes Genocide."""
+    
+    display_name = "Waterfall Kill Count"
+    default = "vanilla"
+    range_start = 1
+    range_end = 100
+    special_range_names = {
+        "vanilla": 18,
+    }
+
+
+class HotlandKillCount(NamedRange):
+    """Amount of kills needed to clear Hotland.
+    Only matters if goal includes Genocide."""
+    
+    display_name = "Hotland Kill Count"
+    default = "vanilla"
+    range_start = 1
+    range_end = 100
+    special_range_names = {
+        "vanilla": 40,
     }
 
 
@@ -401,6 +454,12 @@ class BalanceProceduralSpells(Toggle):
     default = 1
 
 
+class RandomizeDogResidue(Toggle):
+    """Randomize the Dog Residue from completing the Piano puzzle in Waterfall."""
+    display_name = "Randomize Dog Residue"
+    default = 0
+
+
 @dataclass
 class UndertaleOptions(PerGameCommonOptions):
     start_inventory_from_pool:                StartInventoryPool
@@ -413,6 +472,7 @@ class UndertaleOptions(PerGameCommonOptions):
     key_hunt:                                 KeyHunt
     key_pieces:                               KeyPieces
     extra_key_pieces:                         ExtraKeyPieces
+    rando_dog_residue:                        RandomizeDogResidue
     rando_item_button:                        RandoBattleOptions
     rando_jump:                               RandomizeJump
     rando_shoot:                              RandomizeShoot
@@ -428,6 +488,10 @@ class UndertaleOptions(PerGameCommonOptions):
     spare_sanity_pack_size:                   SpareSanityPackSize
     kill_sanity:                              KillSanity
     kill_sanity_pack_size:                    KillSanityPackSize
+    ruins_kill_count:                         RuinsKillCount
+    snowdin_kill_count:                       SnowdinKillCount
+    waterfall_kill_count:                     WaterfallKillCount
+    hotland_kill_count:                       HotlandKillCount
     door_locks:                               AddDoorLocks
     mandatory_door_locks:                     MandatoryDoorLocks
     excluded_door_locks:                      ExcludedDoorLocks

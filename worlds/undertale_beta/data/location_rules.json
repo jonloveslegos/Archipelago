@@ -1,0 +1,1042 @@
+{
+	"regions": {
+		"Menu": {
+			"connections": [
+				{
+					"cannot_doorlock": true,
+					"destination": "room_area1",
+					"rule": ""
+				}
+			]
+		},
+		"room_area1": {
+			"connections": [
+				{
+					"cannot_doorlock": true,
+					"destination": "room_area1_2",
+					"rule": "|1;Ruins Key|"
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_tundra1",
+					"rule": "|Snowdin Key|"
+				}
+			]
+		},
+		"room_area1_2": {
+			"connections": [
+				{
+					"destination": "room_ruins1",
+					"rule": ""
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_area1",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins1": {
+			"connections": [
+				{
+					"destination": "room_ruins2",
+					"rule": ""
+				},
+				{
+					"destination": "room_area1_2",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins2": {
+			"connections": [
+				{
+					"destination": "room_ruins3",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins1",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins3": {
+			"connections": [
+				{
+					"destination": "room_ruins4",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins2",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins4": {
+			"connections": [
+				{
+					"destination": "room_ruins5",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins3",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins5": {
+			"connections": [
+				{
+					"destination": "room_ruins6",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins4",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins6": {
+			"connections": [
+				{
+					"destination": "room_ruins7",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins5",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins7": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins8",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins7A",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins6",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins7A": {
+			"locations": {
+				"Monster Candy Bowl 1": {
+					"id": 79014,
+					"rule": ""
+				},
+				"Monster Candy Bowl 2": {
+					"id": 79015,
+					"rule": ""
+				},
+				"Monster Candy Bowl 3": {
+					"id": 79016,
+					"rule": ""
+				},
+				"Monster Candy Bowl 4": {
+					"id": 79017,
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_ruins7",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins8": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins7",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins9",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins9": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins8",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins10",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins10": {
+			"can_encounter": "ruins",
+			"locations": {
+				"Ruins Invisible Crack Maze": {
+					"id": 79092,
+					"req": [ "extra_chests" ],
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_ruins9",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins11",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins11": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins10",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins12A",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins12A": {
+			"connections": [
+				{
+					"destination": "room_ruins11",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins12",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins12": {
+			"connections": [
+				{
+					"destination": "room_ruins12A",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins12B",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins13",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins12B": {
+			"locations": {
+				"Left Spider Bake Sale": {
+					"id": 79018,
+					"rule": "$can_pay$"
+				},
+				"Right Spider Bake Sale": {
+					"id": 79019,
+					"rule": "$can_pay$"
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_ruins12",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins13": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins12",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins14",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins14": {
+			"can_encounter": "ruins",
+			"locations": {
+				"Faded Ribbon": {
+					"id": 79020,
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_ruins13",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins15A",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins15A": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins14",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins15B",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins15B": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins15A",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins15C",
+					"rule": ""
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_ruins15E",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins15C": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins15B",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins15D",
+					"rule": ""
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_ruins15E",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins15D": {
+			"can_encounter": "ruins",
+			"connections": [
+				{
+					"destination": "room_ruins16",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins15C",
+					"rule": ""
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_ruins15E",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins15E": {
+			"locations": {
+				"Ruins Colored Lever Fall Room": {
+					"id": 79076,
+					"req": [ "extra_chests" ],
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_ruins15A",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins16": {
+			"connections": [
+				{
+					"destination": "room_ruins15D",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins17",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins19",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins17": {
+			"connections": [
+				{
+					"destination": "room_ruins16",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruins18OLD",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins18OLD": {
+			"locations": {
+				"Toy Knife": {
+					"id": 79021,
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_ruins17",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruins19": {
+			"connections": [
+				{
+					"destination": "room_ruins16",
+					"rule": ""
+				},
+				{
+					"destination": "room_torhouse1",
+					"rule": ""
+				}
+			]
+		},
+		"room_torhouse1": {
+			"connections": [
+				{
+					"destination": "room_ruins19",
+					"rule": ""
+				},
+				{
+					"destination": "room_torhouse2",
+					"rule": ""
+				},
+				{
+					"destination": "room_torhouse3",
+					"rule": ""
+				},
+				{
+					"destination": "room_basement1",
+					"rule": ""
+				}
+			]
+		},
+		"room_torhouse2": {
+			"connections": [
+				{
+					"destination": "room_torhouse1",
+					"rule": ""
+				},
+				{
+					"destination": "room_kitchen",
+					"rule": ""
+				}
+			]
+		},
+		"room_kitchen": {
+			"locations": {
+				"Ruins Toriel's Kitchen": {
+					"id": 79078,
+					"req": [ "extra_chests" ],
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_torhouse2",
+					"rule": ""
+				}
+			]
+		},
+		"room_torhouse3": {
+			"connections": [
+				{
+					"destination": "room_torhouse1",
+					"rule": ""
+				},
+				{
+					"destination": "room_torielroom",
+					"rule": ""
+				},
+				{
+					"destination": "room_asrielroom",
+					"rule": ""
+				}
+			]
+		},
+		"room_torielroom": {
+			"locations": {
+				"Ruins Toriel's Room": {
+					"id": 79077,
+					"req": [ "extra_chests" ],
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_torhouse2",
+					"rule": ""
+				}
+			]
+		},
+		"room_asrielroom": {
+			"locations": {
+				"B.Scotch Pie": {
+					"id": 79022,
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_torhouse2",
+					"rule": ""
+				}
+			]
+		},
+		"room_basement1": {
+			"connections": [
+				{
+					"destination": "room_torhouse1",
+					"rule": ""
+				},
+				{
+					"destination": "room_basement2",
+					"rule": "[room_torhouse2] & [room_torhouse3]"
+				}
+			]
+		},
+		"room_basement2": {
+			"connections": [
+				{
+					"destination": "room_basement1",
+					"rule": ""
+				},
+				{
+					"destination": "room_basement3",
+					"rule": ""
+				}
+			]
+		},
+		"room_basement3": {
+			"connections": [
+				{
+					"destination": "room_basement2",
+					"rule": ""
+				},
+				{
+					"destination": "room_basement4",
+					"rule": ""
+				}
+			]
+		},
+		"room_basement4": {
+			"locations": {
+				"Toriel Fight": {
+					"id": 79066,
+					"rule": ""
+				}
+			},
+			"connections": [
+				{
+					"destination": "room_basement3",
+					"rule": ""
+				},
+				{
+					"destination": "room_basement5",
+					"rule": "{Toriel Fight}"
+				}
+			]
+		},
+		"room_basement5": {
+			"connections": [
+				{
+					"destination": "room_basement4",
+					"rule": ""
+				},
+				{
+					"destination": "room_ruinsexit",
+					"rule": ""
+				}
+			]
+		},
+		"room_ruinsexit": {
+			"connections": [
+				{
+					"destination": "room_basement5",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra1": {
+			"connections": [
+				{
+					"cannot_doorlock": true,
+					"destination": "room_area1",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra2",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra2": {
+			"connections": [
+				{
+					"destination": "room_tundra1",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra3",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra3": {
+			"can_encounter": "snowdin",
+			"connections": [
+				{
+					"destination": "room_tundra2",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra4",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra3A",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra3A": {
+			"connections": [
+				{
+					"destination": "room_tundra3",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra4": {
+			"can_encounter": "snowdin",
+			"connections": [
+				{
+					"destination": "room_tundra3",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra5",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra5": {
+			"connections": [
+				{
+					"destination": "room_tundra4",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra6",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra6": {
+			"can_encounter": "snowdin",
+			"connections": [
+				{
+					"destination": "room_tundra5",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra7",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra6A",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra6A": {
+			"connections": [
+				{
+					"destination": "room_tundra6",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra7": {
+			"can_encounter": "snowdin",
+			"connections": [
+				{
+					"destination": "room_tundra6",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra8",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra8": {
+			"connections": [
+				{
+					"destination": "room_tundra7",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra8A",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra9",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra8A": {
+			"connections": [
+				{
+					"destination": "room_tundra8",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra9": {
+			"connections": [
+				{
+					"destination": "room_tundra8",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_spaghetti",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_spaghetti": {
+			"connections": [
+				{
+					"destination": "room_tundra9",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_snowpuzz",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_snowpuzz": {
+			"can_encounter": "snowdin",
+			"connections": [
+				{
+					"destination": "room_tundra_xoxosmall",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_spaghetti",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_xoxosmall": {
+			"connections": [
+				{
+					"destination": "room_tundra_snowpuzz",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_xoxopuzz",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_xoxopuzz": {
+			"connections": [
+				{
+					"destination": "room_tundra_xoxosmall",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_randoblock",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_randoblock": {
+			"connections": [
+				{
+					"destination": "room_tundra_xoxopuzz",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_lesserdog",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_lesserdog": {
+			"connections": [
+				{
+					"destination": "room_tundra_randoblock",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_iceentrance",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_iceentrance": {
+			"connections": [
+				{
+					"destination": "room_tundra_lesserdog",
+					"rule": ""
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_tundra_icehole",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_iceexit_new",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_poffzone",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_icehole": {
+			"connections": [
+				{
+					"destination": "room_tundra_iceentrance",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_iceexit_new": {
+			"connections": [
+				{
+					"destination": "room_tundra_iceentrance",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_iceexit",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_iceexit": {
+			"connections": [
+				{
+					"destination": "room_icecave1",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_iceexit_new",
+					"rule": ""
+				}
+			]
+		},
+		"room_icecave1": {
+			"connections": [
+				{
+					"destination": "room_tundra_iceexit",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_poffzone": {
+			"connections": [
+				{
+					"destination": "room_tundra_iceentrance",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_dangerbridge",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_dangerbridge": {
+			"can_encounter": "snowdin",
+			"connections": [
+				{
+					"destination": "room_tundra_poffzone",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_town": {
+			"connections": [
+				{
+					"destination": "room_tundra_dangerbridge",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_inn",
+					"rule": ""
+				},
+				{
+					"destination": "room_shop1",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_town2",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_grillby",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_library",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_sanshouse",
+					"rule": ""
+				},
+				{
+					"destination": "room_fogroom",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_sansbasement",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_town2": {
+			"connections": [
+				{
+					"destination": "room_tundra_dock",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_dock": {
+			"connections": [
+				{
+					"destination": "room_tundra_town2",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_inn": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_grillby": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_library": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_shop1": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_sanshouse": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				},
+				{
+					"destination": "room_tundra_paproom",
+					"rule": "|Complete Skeleton|"
+				},
+				{
+					"destination": "room_tundra_sansroom",
+					"rule": "|Complete Skeleton|"
+				}
+			]
+		},
+		"room_tundra_paproom": {
+			"connections": [
+				{
+					"destination": "room_sanshouse",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_sansroom": {
+			"connections": [
+				{
+					"destination": "room_sanshouse",
+					"rule": ""
+				}
+			]
+		},
+		"room_tundra_sansbasement": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		},
+		"room_fogroom": {
+			"connections": [
+				{
+					"destination": "room_tundra_town",
+					"rule": ""
+				}
+			]
+		}
+	}
+}
