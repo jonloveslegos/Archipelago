@@ -479,103 +479,103 @@ advancement_table = {
     "Lava Wall 7": AdvData(0, "lava17 1wall", "4", 'Everdawn Basin'),
     "General Gaius": AdvData(None, "", "", 'Everdawn Basin'),
     "Shop Filthy Pendant 1": AdvData(0, "Shop Filthy Pendant 0", "60", "The Glade P2"), # Glade | Shop Filthy Pendant (purchase 1)
-    "Shop Filthy Pendant 2": AdvData(0, "Shop Filthy Pendant 1", "60", "Abadis Forest"), # Glade | Shop Filthy Pendant (purchase 2)
-    "Shop Filthy Pendant 3": AdvData(0, "Shop Filthy Pendant 2", "60", "Abadis Forest"), # Glade | Shop Filthy Pendant (purchase 3)
-    "Shop Filthy Pendant 4": AdvData(0, "Shop Filthy Pendant 3", "60", "Abadis Forest"), # Glade | Shop Filthy Pendant (purchase 4)
+    "Shop Filthy Pendant 2": AdvData(0, "Shop Filthy Pendant 1", "60", "The Glade P2"), # Glade | Shop Filthy Pendant (purchase 2)
+    "Shop Filthy Pendant 3": AdvData(0, "Shop Filthy Pendant 2", "60", "The Glade P2"), # Glade | Shop Filthy Pendant (purchase 3)
+    "Shop Filthy Pendant 4": AdvData(0, "Shop Filthy Pendant 3", "60", "The Glade P2"), # Glade | Shop Filthy Pendant (purchase 4)
     "Shop Egg Shell 1": AdvData(0, "Shop Egg Shell 0", "120", "The Glade P2"), # Glade | Shop Egg Shell (purchase 1)
-    "Shop Egg Shell 2": AdvData(0, "Shop Egg Shell 1", "120", "Abadis Forest"), # Glade | Shop Egg Shell (purchase 2)
-    "Shop Egg Shell 3": AdvData(0, "Shop Egg Shell 2", "120", "Abadis Forest"), # Glade | Shop Egg Shell (purchase 3)
-    "Shop Egg Shell 4": AdvData(0, "Shop Egg Shell 3", "120", "Abadis Forest"), # Glade | Shop Egg Shell (purchase 4)
+    "Shop Egg Shell 2": AdvData(0, "Shop Egg Shell 1", "120", "The Glade P2"), # Glade | Shop Egg Shell (purchase 2)
+    "Shop Egg Shell 3": AdvData(0, "Shop Egg Shell 2", "120", "The Glade P2"), # Glade | Shop Egg Shell (purchase 3)
+    "Shop Egg Shell 4": AdvData(0, "Shop Egg Shell 3", "120", "The Glade P2"), # Glade | Shop Egg Shell (purchase 4)
     "Shop Sand Paper 1": AdvData(0, "Shop Sand Paper 0", "121", "The Glade P2"), # Glade | Shop Sand Paper (purchase 1)
-    "Shop Sand Paper 2": AdvData(0, "Shop Sand Paper 1", "121", "Abadis Forest"), # Glade | Shop Sand Paper (purchase 2)
-    "Shop Sand Paper 3": AdvData(0, "Shop Sand Paper 2", "121", "Abadis Forest"), # Glade | Shop Sand Paper (purchase 3)
-    "Shop Sand Paper 4": AdvData(0, "Shop Sand Paper 3", "121", "Abadis Forest"), # Glade | Shop Sand Paper (purchase 4)
+    "Shop Sand Paper 2": AdvData(0, "Shop Sand Paper 1", "121", "The Glade P2"), # Glade | Shop Sand Paper (purchase 2)
+    "Shop Sand Paper 3": AdvData(0, "Shop Sand Paper 2", "121", "The Glade P2"), # Glade | Shop Sand Paper (purchase 3)
+    "Shop Sand Paper 4": AdvData(0, "Shop Sand Paper 3", "121", "The Glade P2"), # Glade | Shop Sand Paper (purchase 4)
     "Shop Dull Whetstone 1": AdvData(0, "Shop Dull Whetstone 0", "122", "The Glade P2"), # Glade | Shop Dull Whetstone (purchase 1)
-    "Shop Dull Whetstone 2": AdvData(0, "Shop Dull Whetstone 1", "122", "Abadis Forest"), # Glade | Shop Dull Whetstone (purchase 2)
-    "Shop Dull Whetstone 3": AdvData(0, "Shop Dull Whetstone 2", "122", "Abadis Forest"), # Glade | Shop Dull Whetstone (purchase 3)
-    "Shop Dull Whetstone 4": AdvData(0, "Shop Dull Whetstone 3", "122", "Abadis Forest"), # Glade | Shop Dull Whetstone (purchase 4)
+    "Shop Dull Whetstone 2": AdvData(0, "Shop Dull Whetstone 1", "122", "The Glade P2"), # Glade | Shop Dull Whetstone (purchase 2)
+    "Shop Dull Whetstone 3": AdvData(0, "Shop Dull Whetstone 2", "122", "The Glade P2"), # Glade | Shop Dull Whetstone (purchase 3)
+    "Shop Dull Whetstone 4": AdvData(0, "Shop Dull Whetstone 3", "122", "The Glade P2"), # Glade | Shop Dull Whetstone (purchase 4)
     "Shop Leaf Vest 1": AdvData(0, "Shop Leaf Vest 0", "180", "The Glade P2"), # Glade | Shop Leaf Vest (purchase 1)
-    "Shop Leaf Vest 2": AdvData(0, "Shop Leaf Vest 1", "180", "Abadis Forest"), # Glade | Shop Leaf Vest (purchase 2)
-    "Shop Leaf Vest 3": AdvData(0, "Shop Leaf Vest 2", "180", "Abadis Forest"), # Glade | Shop Leaf Vest (purchase 3)
-    "Shop Leaf Vest 4": AdvData(0, "Shop Leaf Vest 3", "180", "Abadis Forest"), # Glade | Shop Leaf Vest (purchase 4)
+    "Shop Leaf Vest 2": AdvData(0, "Shop Leaf Vest 1", "180", "The Glade P2"), # Glade | Shop Leaf Vest (purchase 2)
+    "Shop Leaf Vest 3": AdvData(0, "Shop Leaf Vest 2", "180", "The Glade P2"), # Glade | Shop Leaf Vest (purchase 3)
+    "Shop Leaf Vest 4": AdvData(0, "Shop Leaf Vest 3", "180", "The Glade P2"), # Glade | Shop Leaf Vest (purchase 4)
     "Shop Bark Shirt 1": AdvData(0, "Shop Bark Shirt 0", "181", "The Glade P2"), # Glade | Shop Bark Shirt (purchase 1)
-    "Shop Bark Shirt 2": AdvData(0, "Shop Bark Shirt 1", "181", "Abadis Forest"), # Glade | Shop Bark Shirt (purchase 2)
-    "Shop Bark Shirt 3": AdvData(0, "Shop Bark Shirt 2", "181", "Abadis Forest"), # Glade | Shop Bark Shirt (purchase 3)
-    "Shop Bark Shirt 4": AdvData(0, "Shop Bark Shirt 3", "181", "Abadis Forest"), # Glade | Shop Bark Shirt (purchase 4)
+    "Shop Bark Shirt 2": AdvData(0, "Shop Bark Shirt 1", "181", "The Glade P2"), # Glade | Shop Bark Shirt (purchase 2)
+    "Shop Bark Shirt 3": AdvData(0, "Shop Bark Shirt 2", "181", "The Glade P2"), # Glade | Shop Bark Shirt (purchase 3)
+    "Shop Bark Shirt 4": AdvData(0, "Shop Bark Shirt 3", "181", "The Glade P2"), # Glade | Shop Bark Shirt (purchase 4)
     "Shop Cotton Vest 1": AdvData(0, "Shop Cotton Vest 0", "182", "The Glade P2"), # Glade | Shop Cotton Vest (purchase 1)
-    "Shop Cotton Vest 2": AdvData(0, "Shop Cotton Vest 1", "182", "Abadis Forest"), # Glade | Shop Cotton Vest (purchase 2)
-    "Shop Cotton Vest 3": AdvData(0, "Shop Cotton Vest 2", "182", "Abadis Forest"), # Glade | Shop Cotton Vest (purchase 3)
-    "Shop Cotton Vest 4": AdvData(0, "Shop Cotton Vest 3", "182", "Abadis Forest"), # Glade | Shop Cotton Vest (purchase 4)
+    "Shop Cotton Vest 2": AdvData(0, "Shop Cotton Vest 1", "182", "The Glade P2"), # Glade | Shop Cotton Vest (purchase 2)
+    "Shop Cotton Vest 3": AdvData(0, "Shop Cotton Vest 2", "182", "The Glade P2"), # Glade | Shop Cotton Vest (purchase 3)
+    "Shop Cotton Vest 4": AdvData(0, "Shop Cotton Vest 3", "182", "The Glade P2"), # Glade | Shop Cotton Vest (purchase 4)
     "Shop Dull Ring 1": AdvData(0, "Shop Dull Ring 0", "241", "The Glade P2"), # Glade | Shop Dull Ring (purchase 1)
-    "Shop Dull Ring 2": AdvData(0, "Shop Dull Ring 1", "241", "Abadis Forest"), # Glade | Shop Dull Ring (purchase 2)
-    "Shop Dull Ring 3": AdvData(0, "Shop Dull Ring 2", "241", "Abadis Forest"), # Glade | Shop Dull Ring (purchase 3)
-    "Shop Dull Ring 4": AdvData(0, "Shop Dull Ring 3", "241", "Abadis Forest"), # Glade | Shop Dull Ring (purchase 4)
-    "Shop Treasure Key 1": AdvData(0, "Shop Treasure Key 0", "305", "Cirromon Caverns P2"), # Glade | Shop Treasure Ring (purchase 1)
-    "Shop Treasure Key 2": AdvData(0, "Shop Treasure Key 1", "305", "Cirromon Caverns P2"), # Glade | Shop Treasure Ring (purchase 2)
-    "Shop Treasure Key 3": AdvData(0, "Shop Treasure Key 2", "305", "The Sorrowing Meadow"), # Glade | Shop Treasure Ring (purchase 3)
-    "Shop Treasure Key 4": AdvData(0, "Shop Treasure Key 3", "305", "The Sorrowing Meadow"), # Glade | Shop Treasure Ring (purchase 4)
-    "Shop Treasure Key 5": AdvData(0, "Shop Treasure Key 4", "305", "Blackmoor Mountains"), # Glade | Shop Treasure Ring (purchase 5)
-    "Shop Treasure Key 6": AdvData(0, "Shop Treasure Key 5", "305", "Blackmoor Mountains"), # Glade | Shop Treasure Ring (purchase 6)
+    "Shop Dull Ring 2": AdvData(0, "Shop Dull Ring 1", "241", "The Glade P2"), # Glade | Shop Dull Ring (purchase 2)
+    "Shop Dull Ring 3": AdvData(0, "Shop Dull Ring 2", "241", "The Glade P2"), # Glade | Shop Dull Ring (purchase 3)
+    "Shop Dull Ring 4": AdvData(0, "Shop Dull Ring 3", "241", "The Glade P2"), # Glade | Shop Dull Ring (purchase 4)
+    "Shop Treasure Key 1": AdvData(0, "Shop Treasure Key 0", "305", "The Glade P2"), # Glade | Shop Treasure Key (purchase 1)
+    "Shop Treasure Key 2": AdvData(0, "Shop Treasure Key 1", "305", "The Glade P2"), # Glade | Shop Treasure Key (purchase 2)
+    "Shop Treasure Key 3": AdvData(0, "Shop Treasure Key 2", "305", "The Glade P2"), # Glade | Shop Treasure Key (purchase 3)
+    "Shop Treasure Key 4": AdvData(0, "Shop Treasure Key 3", "305", "The Glade P2"), # Glade | Shop Treasure Key (purchase 4)
+    "Shop Treasure Key 5": AdvData(0, "Shop Treasure Key 4", "305", "The Glade P2"), # Glade | Shop Treasure Key (purchase 5)
+    "Shop Treasure Key 6": AdvData(0, "Shop Treasure Key 5", "305", "The Glade P2"), # Glade | Shop Treasure Key (purchase 6)
     "Level 1": AdvData(0, "Level1", "!", "The Glade P2"),
     "Level 2": AdvData(0, "Level2", "!", "The Glade P2"),
-    "Level 3": AdvData(0, "Level3", "!", "Abadis Forest"),
-    "Level 4": AdvData(0, "Level4", "!", "Abadis Forest"),
-    "Level 5": AdvData(0, "Level5", "!", "Abadis Forest"),
-    "Level 6": AdvData(0, "Level6", "!", "Abadis Forest"),
-    "Level 7": AdvData(0, "Level7", "!", "Abadis Forest"),
-    "Level 8": AdvData(0, "Level8", "!", "Cirromon Caverns P1"),
-    "Level 9": AdvData(0, "Level9", "!", "Cirromon Caverns P1"),
-    "Level 10": AdvData(0, "Level10", "!", "Cirromon Caverns P1"),
-    "Level 11": AdvData(0, "Level11", "!", "Cirromon Caverns P1"),
-    "Level 12": AdvData(0, "Level12", "!", "Cirromon Caverns P2"),
-    "Level 13": AdvData(0, "Level13", "!", "Cirromon Caverns P2"),
-    "Level 14": AdvData(0, "Level14", "!", "Cirromon Caverns P2"),
-    "Level 15": AdvData(0, "Level15", "!", "Cirromon Caverns P2"),
-    "Level 16": AdvData(0, "Level16", "!", "Cirromon Caverns P2"),
-    "Level 17": AdvData(0, "Level17", "!", "Cirromon Caverns P2"),
-    "Level 18": AdvData(0, "Level18", "!", "Cirromon Caverns P2"),
-    "Level 19": AdvData(0, "Level19", "!", "Cirromon Caverns P2"),
-    "Level 20": AdvData(0, "Level20", "!", "Cirromon Caverns P2"),
-    "Level 21": AdvData(0, "Level21", "!", "Cirromon Caverns P2"),
-    "Level 22": AdvData(0, "Level22", "!", "Cirromon Caverns P2"),
-    "Level 23": AdvData(0, "Level23", "!", "Cirromon Caverns P2"),
-    "Level 24": AdvData(0, "Level24", "!", "Blackmoor Mountains"),
-    "Level 25": AdvData(0, "Level25", "!", "Blackmoor Mountains"),
-    "Level 26": AdvData(0, "Level26", "!", "Blackmoor Mountains"),
-    "Level 27": AdvData(0, "Level27", "!", "Blackmoor Mountains"),
-    "Level 28": AdvData(0, "Level28", "!", "Blackmoor Mountains"),
-    "Level 29": AdvData(0, "Level29", "!", "Blackmoor Mountains"),
-    "Level 30": AdvData(0, "Level30", "!", "Everdawn Basin"),
-    "Level 31": AdvData(0, "Level31", "!", "Everdawn Basin"),
-    "Level 32": AdvData(0, "Level32", "!", "Everdawn Basin"),
-    "Level 33": AdvData(0, "Level33", "!", "Everdawn Basin"),
-    "Level 34": AdvData(0, "Level34", "!", "Everdawn Basin"),
-    "Level 35": AdvData(0, "Level35", "!", "Everdawn Basin"),
-    "Level 36": AdvData(0, "Level36", "!", "Everdawn Basin"),
-    "Level 37": AdvData(0, "Level37", "!", "Everdawn Basin"),
-    "Level 38": AdvData(0, "Level38", "!", "Everdawn Basin"),
-    "Level 39": AdvData(0, "Level39", "!", "Everdawn Basin"),
-    "Level 40": AdvData(0, "Level40", "!", "Everdawn Basin"),
-    "Level 41": AdvData(0, "Level41", "!", "Everdawn Basin"),
-    "Level 42": AdvData(0, "Level42", "!", "Everdawn Basin"),
-    "Level 43": AdvData(0, "Level43", "!", "Everdawn Basin"),
-    "Level 44": AdvData(0, "Level44", "!", "Everdawn Basin"),
-    "Level 45": AdvData(0, "Level45", "!", "Everdawn Basin"),
-    "Level 46": AdvData(0, "Level46", "!", "Everdawn Basin"),
-    "Level 47": AdvData(0, "Level47", "!", "Everdawn Basin"),
-    "Level 48": AdvData(0, "Level48", "!", "Everdawn Basin"),
-    "Level 49": AdvData(0, "Level49", "!", "Everdawn Basin"),
-    "Level 50": AdvData(0, "Level50", "!", "Everdawn Basin"),
-    "Level 51": AdvData(0, "Level51", "!", "Everdawn Basin"),
-    "Level 52": AdvData(0, "Level52", "!", "Everdawn Basin"),
-    "Level 53": AdvData(0, "Level53", "!", "Everdawn Basin"),
-    "Level 54": AdvData(0, "Level54", "!", "Everdawn Basin"),
-    "Level 55": AdvData(0, "Level55", "!", "Everdawn Basin"),
-    "Level 56": AdvData(0, "Level56", "!", "Everdawn Basin"),
-    "Level 57": AdvData(0, "Level57", "!", "Everdawn Basin"),
-    "Level 58": AdvData(0, "Level58", "!", "Everdawn Basin"),
-    "Level 59": AdvData(0, "Level59", "!", "Everdawn Basin"),
-    "Level 60": AdvData(0, "Level60", "!", "Everdawn Basin"),
+    "Level 3": AdvData(0, "Level3", "!", "The Glade P2"),
+    "Level 4": AdvData(0, "Level4", "!", "The Glade P2"),
+    "Level 5": AdvData(0, "Level5", "!", "The Glade P2"),
+    "Level 6": AdvData(0, "Level6", "!", "The Glade P2"),
+    "Level 7": AdvData(0, "Level7", "!", "The Glade P2"),
+    "Level 8": AdvData(0, "Level8", "!", "The Glade P2"),
+    "Level 9": AdvData(0, "Level9", "!", "The Glade P2"),
+    "Level 10": AdvData(0, "Level10", "!", "The Glade P2"),
+    "Level 11": AdvData(0, "Level11", "!", "The Glade P2"),
+    "Level 12": AdvData(0, "Level12", "!", "The Glade P2"),
+    "Level 13": AdvData(0, "Level13", "!", "The Glade P2"),
+    "Level 14": AdvData(0, "Level14", "!", "The Glade P2"),
+    "Level 15": AdvData(0, "Level15", "!", "The Glade P2"),
+    "Level 16": AdvData(0, "Level16", "!", "The Glade P2"),
+    "Level 17": AdvData(0, "Level17", "!", "The Glade P2"),
+    "Level 18": AdvData(0, "Level18", "!", "The Glade P2"),
+    "Level 19": AdvData(0, "Level19", "!", "The Glade P2"),
+    "Level 20": AdvData(0, "Level20", "!", "The Glade P2"),
+    "Level 21": AdvData(0, "Level21", "!", "The Glade P2"),
+    "Level 22": AdvData(0, "Level22", "!", "The Glade P2"),
+    "Level 23": AdvData(0, "Level23", "!", "The Glade P2"),
+    "Level 24": AdvData(0, "Level24", "!", "The Glade P2"),
+    "Level 25": AdvData(0, "Level25", "!", "The Glade P2"),
+    "Level 26": AdvData(0, "Level26", "!", "The Glade P2"),
+    "Level 27": AdvData(0, "Level27", "!", "The Glade P2"),
+    "Level 28": AdvData(0, "Level28", "!", "The Glade P2"),
+    "Level 29": AdvData(0, "Level29", "!", "The Glade P2"),
+    "Level 30": AdvData(0, "Level30", "!", "The Glade P2"),
+    "Level 31": AdvData(0, "Level31", "!", "The Glade P2"),
+    "Level 32": AdvData(0, "Level32", "!", "The Glade P2"),
+    "Level 33": AdvData(0, "Level33", "!", "The Glade P2"),
+    "Level 34": AdvData(0, "Level34", "!", "The Glade P2"),
+    "Level 35": AdvData(0, "Level35", "!", "The Glade P2"),
+    "Level 36": AdvData(0, "Level36", "!", "The Glade P2"),
+    "Level 37": AdvData(0, "Level37", "!", "The Glade P2"),
+    "Level 38": AdvData(0, "Level38", "!", "The Glade P2"),
+    "Level 39": AdvData(0, "Level39", "!", "The Glade P2"),
+    "Level 40": AdvData(0, "Level40", "!", "The Glade P2"),
+    "Level 41": AdvData(0, "Level41", "!", "The Glade P2"),
+    "Level 42": AdvData(0, "Level42", "!", "The Glade P2"),
+    "Level 43": AdvData(0, "Level43", "!", "The Glade P2"),
+    "Level 44": AdvData(0, "Level44", "!", "The Glade P2"),
+    "Level 45": AdvData(0, "Level45", "!", "The Glade P2"),
+    "Level 46": AdvData(0, "Level46", "!", "The Glade P2"),
+    "Level 47": AdvData(0, "Level47", "!", "The Glade P2"),
+    "Level 48": AdvData(0, "Level48", "!", "The Glade P2"),
+    "Level 49": AdvData(0, "Level49", "!", "The Glade P2"),
+    "Level 50": AdvData(0, "Level50", "!", "The Glade P2"),
+    "Level 51": AdvData(0, "Level51", "!", "The Glade P2"),
+    "Level 52": AdvData(0, "Level52", "!", "The Glade P2"),
+    "Level 53": AdvData(0, "Level53", "!", "The Glade P2"),
+    "Level 54": AdvData(0, "Level54", "!", "The Glade P2"),
+    "Level 55": AdvData(0, "Level55", "!", "The Glade P2"),
+    "Level 56": AdvData(0, "Level56", "!", "The Glade P2"),
+    "Level 57": AdvData(0, "Level57", "!", "The Glade P2"),
+    "Level 58": AdvData(0, "Level58", "!", "The Glade P2"),
+    "Level 59": AdvData(0, "Level59", "!", "The Glade P2"),
+    "Level 60": AdvData(0, "Level60", "!", "The Glade P2"),
 }
 
 i = 1

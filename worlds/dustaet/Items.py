@@ -216,6 +216,7 @@ item_table = {
     "FocusRing Blueprint": ItemData(10259, "-259", False),
     "DevastationRing Blueprint": ItemData(10260, "-260", False),
     "WeddingRing Blueprint": ItemData(10261, "-261", False),
+    "Out of Logic Access": ItemData(None, "", True),
 }
 
 required_items = {

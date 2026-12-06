@@ -28,6 +28,7 @@ class DustAETWorld(World):
     options: DustAETOptions
     topology_present = True
     web = DustAETWeb()
+    glitches_item_name = "Out of Logic Access"
 
     item_name_to_id = {name: data.code for name, data in item_table.items()}
     location_name_to_id = {name: data.id for name, data in advancement_table.items()}
@@ -60,9 +61,8 @@ class DustAETWorld(World):
                     pass
                 else:
                     itempool += [lookup_game_id_to_name[advancement_table[name].vanilla_item_id]]
-        self.multiworld.get_location("General Gaius", self.player).place_locked_item(
+        self.get_location("General Gaius").place_locked_item(
             self.create_event("Victory", ItemClassification.progression))
-        self.multiworld.completion_condition[self.player] = lambda state: state.has("Victory", self.player)
         if not self.options.randomize_starting_abilities:
             self.multiworld.get_location("Starting Ability 2", self.player).place_locked_item(self.create_item("Slash"))
             self.multiworld.get_location("Starting Ability 3", self.player).place_locked_item(self.create_item("Jump"))
