@@ -9,7 +9,7 @@ class DustAETLogic(LogicMixin):
 
 # Sets rules on entrances and advancements that are always applied
 def set_rules(self) -> None:
-    set_rule(self.multiworld.get_entrance("To Aurora Village from The Glade P2", self.player), lambda state: state.has("Dust Storm", self.player))
+    set_rule(self.multiworld.get_entrance("To Aurora Village from The Glade P2", self.player), lambda state: state.has("Dust Storm", self.player) or state.has("Aerial Dust Storm", self.player))
     set_rule(self.multiworld.get_entrance("To The Glade P2 from The Glade P1", self.player), lambda state: state.has("Slash", self.player))
     set_rule(self.multiworld.get_entrance("To The Sorrowing Meadow from Cirromon Caverns P2", self.player), lambda state: state.has("RedKey", self.player))
     set_rule(self.multiworld.get_entrance("To Cirromon Caverns P2 from Cirromon Caverns P1", self.player), lambda state: state.has("Crouch Slide", self.player))
@@ -22,6 +22,7 @@ def set_rules(self) -> None:
     set_rule(self.multiworld.get_location("Ivydale Wall 2", self.player), lambda state: state.has("Crouch Slide", self.player) or state.has("WhiteKey", self.player))
     set_rule(self.multiworld.get_location("Ivydale Wall 3", self.player), lambda state: state.has("WhiteKey", self.player))
     set_rule(self.multiworld.get_location("Ivydale Laundry", self.player), lambda state: state.has("WhiteKey", self.player))
+    set_rule(self.multiworld.get_location("Ability 14", self.player), lambda state: state.has("RedKey", self.player))
     set_rule(self.multiworld.get_location("Forest Chest 4 Item 1", self.player), lambda state: state.has("Iron Grip", self.player))
     set_rule(self.multiworld.get_location("Forest Chest 4 Item 2", self.player), lambda state: state.has("Iron Grip", self.player))
     set_rule(self.multiworld.get_location("Forest Chest 3 Item 1", self.player), lambda state: state.has("Double Jump", self.player))
