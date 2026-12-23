@@ -941,7 +941,8 @@
 				},
 				{
 					"destination": "room_tundra_sanshouse",
-					"rule": "{Papyrus Fight}"
+					"rule": "{Papyrus Fight}",
+					"req": [ "pacifist" ]
 				},
 				{
 					"destination": "room_fogroom",
@@ -949,7 +950,8 @@
 				},
 				{
 					"destination": "room_tundra_sansbasement",
-					"rule": ""
+					"rule": "[room_sanscorridor]",
+					"req": [ "pacifist" ]
 				}
 			]
 		},
@@ -1009,15 +1011,18 @@
 			"connections": [
 				{
 					"destination": "room_tundra_town",
-					"rule": ""
+					"rule": "",
+					"req": [ "pacifist" ]
 				},
 				{
 					"destination": "room_tundra_paproom",
-					"rule": "|Complete Skeleton|"
+					"rule": "|Complete Skeleton|",
+					"req": [ "pacifist" ]
 				},
 				{
 					"destination": "room_tundra_sansroom",
-					"rule": "|Complete Skeleton|"
+					"rule": "|Complete Skeleton|",
+					"req": [ "pacifist" ]
 				}
 			]
 		},
@@ -1025,7 +1030,8 @@
 			"connections": [
 				{
 					"destination": "room_sanshouse",
-					"rule": ""
+					"req": [ "pacifist" ],
+					"rule": "|Complete Skeleton|"
 				}
 			]
 		},
@@ -1033,7 +1039,8 @@
 			"connections": [
 				{
 					"destination": "room_sanshouse",
-					"rule": ""
+					"req": [ "pacifist" ],
+					"rule": "|Complete Skeleton|"
 				}
 			]
 		},
@@ -1041,6 +1048,7 @@
 			"connections": [
 				{
 					"destination": "room_tundra_town",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
@@ -1453,7 +1461,13 @@
 				},
 				{
 					"destination": "room_water_undyneyard",
-					"rule": "|Fish|"
+					"rule": "|Fish|",
+					"req": [ "pacifist" ]
+				},
+				{
+					"destination": "room_water_undyneyard",
+					"rule": "",
+					"req": [ "not_pacifist" ]
 				},
 				{
 					"destination": "room_water_blookyard",
@@ -1538,7 +1552,8 @@
 				{
 					"cannot_doorlock": true,
 					"destination": "room_water_undynehouse",
-					"rule": "{Papyrus Hangout} & {Undyne Fight}"
+					"rule": "{Papyrus Hangout} & {Undyne Fight}",
+					"req": [ "pacifist" ]
 				}
 			]
 		},
@@ -1547,6 +1562,7 @@
 				{
 					"cannot_doorlock": true,
 					"destination": "room_water_undyneyard",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
@@ -1667,7 +1683,13 @@
 				},
 				{
 					"destination": "room_water20",
-					"rule": ""
+					"rule": "",
+					"req": [ "not_genocide" ]
+				},
+				{
+					"destination": "room_water20",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -1768,7 +1790,13 @@
 				},
 				{
 					"destination": "room_fire_elevator_l1",
-					"rule": ""
+					"rule": "",
+					"req": [ "not_genocide" ]
+				},
+				{
+					"destination": "room_fire_elevator_l1",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -1790,12 +1818,26 @@
 				{
 					"cannot_doorlock": true,
 					"destination": "room_fire_elevator_l2",
-					"rule": ""
+					"rule": "",
+					"req": [ "not_genocide" ]
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_fire_elevator_l2",
+					"rule": "",
+					"req": [ "genocide" ]
 				},
 				{
 					"cannot_doorlock": true,
 					"destination": "room_fire_elevator_l3",
-					"rule": ""
+					"rule": "",
+					"req": [ "not_genocide" ]
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_fire_elevator_l3",
+					"rule": "",
+					"req": [ "genocide" ]
 				},
 				{
 					"cannot_doorlock": true,
@@ -1810,7 +1852,14 @@
 				{
 					"cannot_doorlock": true,
 					"destination": "room_fire_elevator_r3",
-					"rule": ""
+					"rule": "",
+					"req": [ "not_genocide" ]
+				},
+				{
+					"cannot_doorlock": true,
+					"destination": "room_fire_elevator_r3",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -1851,7 +1900,8 @@
 				},
 				{
 					"destination": "room_fire_labelevator",
-					"rule": "{Alphys Date} & |DT Extractor|"
+					"rule": "{Alphys Date} & |DT Extractor|",
+					"req": [ "pacifist" ]
 				}
 			]
 		},
@@ -1931,7 +1981,13 @@
 				},
 				{
 					"destination": "room_fire_turn",
-					"rule": ""
+					"rule": "",
+					"req": [ "no_genocide" ]
+				},
+				{
+					"destination": "room_fire_turn",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -2012,157 +2068,157 @@
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
 					"destination": "room_fire_hotdog",
-					"rule": ""
+					"rule": "",
+					"req": [ "no_genocide" ]
 				}
 			]
 		},
 		"room_fire_hotdog": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_elevator_r2",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_walkandbranch",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_walkandbranch": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_hotdog",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_sorry",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_apron",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire10",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_sorry": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_walkandbranch",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_apron": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_walkandbranch",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire10": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_walkandbranch",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_rpuzzle",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_rpuzzle": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire10",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_mewmew2",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_mewmew2": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_rpuzzle",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_boysnightout",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_boysnightout": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_mewmew2",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_newsreport",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_newsreport": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_boysnightout",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_coreview2",
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_coreview2": {
-			"tags": [ "no_genocide" ],
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_newsreport",
 					"rule": ""
 				},
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_elevator_l2",
 					"rule": ""
 				}
@@ -2171,7 +2227,7 @@
 		"room_fire_elevator_l2": {
 			"connections": [
 				{
-					"tags": [ "no_genocide" ],
+					"req": [ "no_genocide" ],
 					"destination": "room_fire_coreview2",
 					"rule": ""
 				},
@@ -2223,7 +2279,13 @@
 				},
 				{
 					"destination": "room_fire_savepoint2",
-					"rule": ""
+					"rule": "",
+					"req": [ "no_genocide" ]
+				},
+				{
+					"destination": "room_fire_savepoint2",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -2305,11 +2367,6 @@
 		},
 		"room_fire_operatest": {
 			"connections": [
-				{
-					"cannot_doorlock": true,
-					"destination": "room_fire_multitile",
-					"rule": ""
-				},
 				{
 					"destination": "room_fire_hotelfront_1",
 					"rule": ""
@@ -2402,7 +2459,8 @@
 				{
 					"cannot_doorlock": true,
 					"destination": "room_fire_hotelbed",
-					"rule": ""
+					"rule": "",
+					"req": [ "no_genocide" ]
 				},
 				{
 					"destination": "room_fire_precore",
@@ -2427,9 +2485,11 @@
 			]
 		},
 		"room_fire_hotelbed": {
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
 					"destination": "room_fire_hoteldoors",
+					"req": [ "no_genocide" ],
 					"rule": ""
 				}
 			]
@@ -2682,7 +2742,13 @@
 				},
 				{
 					"destination": "room_fire_core_bridge",
-					"rule": ""
+					"rule": "",
+					"req": [ "no_genocide" ]
+				},
+				{
+					"destination": "room_fire_core_bridge",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -2746,7 +2812,13 @@
 				},
 				{
 					"destination": "room_fire_core_metttest",
-					"rule": ""
+					"rule": "",
+					"req": [ "no_genocide" ]
+				},
+				{
+					"destination": "room_fire_core_metttest",
+					"rule": "",
+					"req": [ "genocide" ]
 				}
 			]
 		},
@@ -2999,280 +3071,349 @@
 				},
 				{
 					"destination": "room_castle_prebarrier",
+					"req": [ "no_genocide" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_castle_prebarrier": {
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
 					"destination": "room_castle_throneroom",
+					"req": [ "no_genocide" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_castle_barrier",
+					"req": [ "no_genocide" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_castle_barrier": {
+			"req": [ "no_genocide" ],
 			"connections": [
 				{
 					"destination": "room_castle_prebarrier",
+					"req": [ "no_genocide" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_fire_labelevator": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_fire_lab1",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"cannot_doorlock": true,
 					"destination": "room_truelab_elevatorinside",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_elevatorinside": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_elevator",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_elevator": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_elevatorinside",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_hall1",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_hall1": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_elevator",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_hub",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_hub": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hall1",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_hall2",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_prebed",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_castle_elevator",
+					"req": [ "pacifist" ],
 					"rule": "[room_truelab_redlever] & [room_truelab_bluelever] & [room_truelab_shower] & [room_truelab_tv] & [room_truelab_greenlever] & [room_truelab_fan]"
 				}
 			]
 		},
 		"room_truelab_hall2": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hub",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_operatingroom",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_operatingroom": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hall2",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_redlever",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_redlever": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_operatingroom",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_prebed": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_bedroom",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_hub",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_bedroom": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_prebed",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_mirror",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_hall3",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_mirror": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_bedroom",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_bluelever",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_bluelever": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_mirror",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_hall3": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_bedroom",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_shower",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_determination",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_fan",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_shower": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hall3",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_fan": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hall3",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_determination": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hall3",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_tv",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_cooler",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_tv": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_determination",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_cooler": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_determination",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_greenlever",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_castle_elevator": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_hub",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_prepower",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"cannot_doorlock": true,
 					"destination": "room_castle_elevatorout",
+					"req": [ "pacifist" ],
 					"rule": "[room_truelab_power]"
 				}
 			]
 		},
 		"room_truelab_prepower": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_castle_elevator",
+					"req": [ "pacifist" ],
 					"rule": ""
 				},
 				{
 					"destination": "room_truelab_power",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
 		},
 		"room_truelab_power": {
+			"req": [ "pacifist" ],
 			"connections": [
 				{
 					"destination": "room_truelab_prepower",
+					"req": [ "pacifist" ],
 					"rule": ""
 				}
 			]
