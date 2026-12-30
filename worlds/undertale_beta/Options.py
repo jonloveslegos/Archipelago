@@ -186,7 +186,7 @@ class KillSanityPackSize(Range):
 
 class LoveReductionTraps(Range):
     """Adds this many Love Reduction Traps to the pool. Only matters if your goal includes Genocide route, and has Randomize LOVE enabled
-    Permenantly reduces your current LOVE by 1 (Max HP and ATK cannot be lowered below 1, and the Stat Menu displays ATK and DEF as 10 lower than it actually is)
+    Reduces your current LOVE by 1 (Max HP and ATK cannot be lowered below 1)
     Warning: High values tend to cause many Hub Shop locations to be added to fit all of the items"""
     display_name = "LOVE Reduction Traps"
     default = 0
@@ -196,7 +196,7 @@ class LoveReductionTraps(Range):
 
 class MaxHPReductionTraps(Range):
     """Adds this many Max HP Reduction Traps to the pool. Only matters if your goal includes Genocide route, and has Randomize Stats enabled
-    Permenantly reduces your current Max HP by 4 (Minimum of 1)
+    Reduces your current Max HP by 4 (Minimum of 1)
     Warning: High values tend to cause many Hub Shop locations to be added to fit all of the items"""
     display_name = "Max HP Reduction Traps"
     default = 0
@@ -206,7 +206,7 @@ class MaxHPReductionTraps(Range):
 
 class ATKReductionTraps(Range):
     """Adds this many ATK Reduction Traps to the pool. Only matters if your goal includes Genocide route, and has Randomize Stats enabled
-    Permenantly reduces your current ATK by 2 (Minimum of 1, and is display as 10 lower in the Stat Menu)
+    Reduces your current ATK by 2 (Minimum of 1)
     Warning: High values tend to cause many Hub Shop locations to be added to fit all of the items"""
     display_name = "ATK Reduction Traps"
     default = 0
@@ -216,12 +216,43 @@ class ATKReductionTraps(Range):
 
 class DEFReductionTraps(Range):
     """Adds this many DEF Reduction Traps to the pool. Only matters if your goal includes Genocide route, and has Randomize Stats enabled
-    Permenantly reduces your current DEF by 1 (No minimum, and is display as 10 lower in the Stat Menu)
+    Reduces your current DEF by 1 (No minimum)
     Warning: High values tend to cause many Hub Shop locations to be added to fit all of the items"""
     display_name = "DEF Reduction Traps"
     default = 0
     range_start = 0
     range_end = 15
+
+
+class ReductionTrapLength(NamedRange):
+    """Amount of battles Stat Reduction Traps will last.
+    Forever: Stat Reduction Traps will never go away, you will have lowered stats for the rest of the playthrough.
+    1-100: Stat Reduction Traps will go away after this many battles occur.
+    Only matters if including Stat Reduction Traps (LOVE, HP, ATK, DEF)"""
+    
+    display_name = "Reduction Trap Length"
+    default = 3
+    range_start = 0
+    range_end = 100
+    special_range_names = {
+        "forever": 0,
+    }
+
+
+class ReductionTrapsDeathRemoval(Toggle):
+    """If dying removes Stat Reduction Traps regardless of chosen length.
+    Only matters if including Stat Reduction Traps (LOVE, HP, ATK, DEF)"""
+    
+    display_name = "Reduction Trap Death Removal"
+    default = 1
+
+
+class IceTrapDeathRemoval(Toggle):
+    """If dying removes Ice Traps.
+    Only matters if including Ice Traps"""
+    
+    display_name = "Ice Trap Death Removal"
+    default = 1
 
 
 class CutItems(Toggle):
@@ -509,9 +540,12 @@ class UndertaleOptions(PerGameCommonOptions):
     no_equips:                                NoEquips
     only_flakes:                              OnlyFlakes
     ice_traps:                                IceTraps
+    ice_trap_death_removal:                   IceTrapDeathRemoval
     love_reduction_traps:                     LoveReductionTraps
     max_hp_reduction_traps:                   MaxHPReductionTraps
     atk_reduction_traps:                      ATKReductionTraps
     def_reduction_traps:                      DEFReductionTraps
+    reduction_trap_length:                    ReductionTrapLength
+    reduction_trap_death_removal:             ReductionTrapsDeathRemoval
     # gifting:                                  Gifting
     # entrance_rando:                           EntranceRando

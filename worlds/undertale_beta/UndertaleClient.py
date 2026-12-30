@@ -171,7 +171,7 @@ class UndertaleContext(CommonContext):
                             "roomrando.enabled" == file:
                         os.remove(os.path.join(root, file))
                     elif file.endswith(("only_tem", "disconnected", "connected", ".item", "items.itsem", ".victory", ".route", ".playerspot", ".mad",
-                                        ".youdied", ".lv", ".flag", ".hint", ".pack", "roomrando", "no_chest", "hub_shop_cost", "hub_shop_count")):
+                                        ".youdied", ".lv", ".flag", ".hint", ".pack", "roomrando", "no_chest", "hub_shop_cost", "hub_shop_count", ".death", ".length")):
                         os.remove(os.path.join(root, file))
                 except Exception as error:
                     print(str(error))
@@ -284,6 +284,15 @@ async def process_undertale_cmd(ctx: UndertaleContext, cmd: str, args: dict):
             filename = f"only_tem"
             with open(os.path.join(ctx.save_game_folder, filename), "w") as f:
                 f.close()
+        if args["slot_data"]["reduction_trap_death_removal"]:
+            with open(os.path.join(ctx.save_game_folder, "reduction.death"), "w") as f:
+                f.close()
+        if args["slot_data"]["ice_trap_death_removal"]:
+            with open(os.path.join(ctx.save_game_folder, "ice.death"), "w") as f:
+                f.close()
+        with open(os.path.join(ctx.save_game_folder, "reduction.length"), "w") as f:
+            f.write(str(args["slot_data"]["reduction_trap_length"]))
+            f.close()
         with open(os.path.join(ctx.save_game_folder, f"hub_shop_cost"), "w") as f:
             f.write(str(args["slot_data"]["hub_shop_cost"]))
             f.close()

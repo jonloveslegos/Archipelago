@@ -142,7 +142,10 @@ class UndertaleWorld(World):
             "snowdin_kill_count": self.options.snowdin_kill_count.value,
             "waterfall_kill_count": self.options.waterfall_kill_count.value,
             "hotland_kill_count": self.options.hotland_kill_count.value,
-            "rando_dog_residue": bool(self.options.rando_dog_residue.value)
+            "rando_dog_residue": bool(self.options.rando_dog_residue.value),
+            "ice_trap_death_removal": bool(self.options.ice_trap_death_removal.value),
+            "reduction_trap_length": self.options.reduction_trap_length.value,
+            "reduction_trap_death_removal": bool(self.options.reduction_trap_death_removal.value)
         }
 
     def get_filler_item_name(self):
